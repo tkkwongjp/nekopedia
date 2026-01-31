@@ -37,7 +37,7 @@ flutter doctor
 
 ```bash
 # プロジェクトディレクトリに移動
-cd cat_breeds_app
+cd nekopedia
 
 # 依存関係をインストール
 flutter pub get
