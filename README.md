@@ -96,3 +96,16 @@ UI文字列を`constants/strings.dart`に集約。Flutter公式の多言語対�
 - セットアップが簡単（ARBファイル+コード生成が不要）
 - 文字列の変更が1箇所で完結
 - 将来の多言語対応時に`flutter_localizations`への移行が容易
+
+### 動作デモ
+
+Android:
+
+https://github.com/user-attachments/assets/f396835b-2ad0-49be-90ab-ce27f1958eb5
+
+iOS:
+
+https://github.com/user-attachments/assets/0be218ce-8594-4924-b5b2-49473575b955
+
+
+
