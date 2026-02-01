@@ -97,6 +97,14 @@ UI文字列を`constants/strings.dart`に集約。Flutter公式の多言語対�
 - 文字列の変更が1箇所で完結
 - 将来の多言語対応時に`flutter_localizations`への移行が容易
 
+**ローカル検索の設計判断**
+
+検索機能はクライアントサイドフィルタリングを採用。理由：
+- 使用APIにサーバーサイド検索機能がない
+- 全件取得してから検索する方式は、データ量が増えた場合にスケールしない
+- UIで「読み込み済みのデータを絞り込み」と明示し、ユーザーの期待値を適切に設定
+- 未取得ページのデータが検索対象外となる制約は、仕様として許容
+
 ### 動作デモ
 
 Android:
@@ -106,6 +114,3 @@ https://github.com/user-attachments/assets/f396835b-2ad0-49be-90ab-ce27f1958eb5
 iOS:
 
 https://github.com/user-attachments/assets/0be218ce-8594-4924-b5b2-49473575b955
-
-
-
